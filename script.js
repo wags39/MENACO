@@ -13,129 +13,129 @@ const countries = [
         id: "af",
         name: "Afghanistan",
         region: "South/Central Asia",
-        population: "38,346,720",
+        population: "49.47M",
         religion: "Sunni",
-        gdp: "60.803 billion"
+        gdp: "$83.238 billion"
     },
     {
         id: "bh",
         name: "Bahrain",
         region: "Gulf",
-        population: "1,540,558",
+        population: "1.57M",
         religion: "Muslim",
-        gdp: "72.627 billion"
+        gdp: "$93.937 billion"
     },
     {
         id: "eg",
         name: "Egypt",
         region: "North Africa",
-        population: "107,770,524",
+        population: "112.87M",
         religion: "Sunni",
-        gdp: "1.264 trillion"
+        gdp: "$1.958 trillion"
     },
     {
         id: "ir",
         name: "Iran",
         region: "West Asia",
-        population: "86,758,304",
+        population: "89.18M",
         religion: "Shia",
-        gdp: "1.319 trillion"
+        gdp: "$1.486 trillion"
     },
     {
         id: "iq",
         name: "Iraq",
         region: "West Asia",
-        population: "40,462,701",
+        population: "42.92M",
         religion: "Shia",
-        gdp: "390.165 billion"
+        gdp: "$585.887 billion"
     },
     {
         id: "il",
         name: "Israel",
         region: "Levant",
-        population: "8,914,855",
+        population: "9.40M",
         religion: "Jewish",
-        gdp: "393.861 billion"
+        gdp: "$472.177 billion"
     },
     {
         id: "jo",
         name: "Jordan",
         region: "Levant",
-        population: "10,998,531",
+        population: "11.31M",
         religion: "Sunni",
-        gdp: "102.822 billion"
+        gdp: "$109.986 billion"
     },
     {
         id: "lb",
         name: "Lebanon",
         region: "Levant",
-        population: "5,331,203",
+        population: "5.36M",
         religion: "Muslim",
-        gdp: "72.577 billion"
+        gdp: "$65.415 billion"
     },
     {
         id: "ly",
         name: "Libya",
         region: "North Africa",
-        population: "7,137,931",
+        population: "7.36M",
         religion: "Sunni",
-        gdp: "147.942 billion"
+        gdp: "$90.609 billion"
     },
     {
         id: "om",
         name: "Oman",
         region: "Gulf",
-        population: "3,764,348",
+        population: "3.97M",
         religion: "Muslim",
-        gdp: "155.028 billion"
+        gdp: "$193.591 billion"
     },
     {
         id: "qa",
         name: "Qatar",
         region: "Gulf",
-        population: "2,532,104",
+        population: "2.57M",
         religion: "Muslim",
-        gdp: "249.639 billion"
+        gdp: "$317.064 billion"
     },
     {
         id: "sa",
         name: "Saudi Arabia",
         region: "Gulf",
-        population: "35,354,380",
+        population: "36.54M",
         religion: "Sunni",
-        gdp: "1.594 trillion"
+        gdp: "$2.213 trillion"
     },
     {
         id: "sd",
         name: "Sudan",
         region: "North Africa",
-        population: "47,958,856",
+        population: "50.47M",
         religion: "Sunni",
-        gdp: "168.98 billion"
+        gdp: "$94.42 billion"
     },
     {
         id: "sy",
         name: "Syria",
         region: "Levant",
-        population: "21,563,800",
+        population: "24.26M",
         religion: "Sunni",
-        gdp: "50.28 billion"
+        gdp: "$98.858 billion"
     },
     {
         id: "tr",
         name: "Turkey",
         region: "West Asia",
-        population: "83,047,706",
+        population: "84.63M",
         religion: "Sunni",
-        gdp: "2.668 trillion"
+        gdp: "$3.018 trillion"
     },
     {
         id: "ae",
         name: "United Arab Emirates",
         region: "Gulf",
-        population: "9,915,803",
+        population: "10.09M",
         religion: "Muslim",
-        gdp: "653.067 billion"
+        gdp: "$745.994 billion"
     }
 ];
 
