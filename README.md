@@ -41,6 +41,16 @@ live-server
 
 ## Updates
 
+## Version 2.0 (Sunset)
+
+Sunset is the first major update to MENACO in three years. The entire application has been redesigned with a more modern and professional look. Additional sections and features have also been added, along with a brand new color pallete and logo. Finally, whereas the prior versions where desktop-only, this current version now works on **desktop, tablet, and mobile devices**.
+
+Features added include:
+
+- Search functionality
+- Statistics and History sections
+- Section and Country Cards
+
 ### Version 1.1 (Sunrise 1.1)
 
 Slight update to **Sunrise** version with spelling errors corrected and _ABOUT_ modal added. Available through clicking on **MENACO** logo within the navigation bar.

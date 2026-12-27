@@ -1,103 +1,417 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MENACO</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <nav class="navbar">
-      <ul class="nav left">
-        <li class="item">
-          <a href="#" class="reset">Reset</a>
-        </li>
-        <li class="item">
-          <a href="#stats" class="btn">Statistics</a>
-        </li>
-        <li class="item">
-          <a href="#choice" class="btn">States</a>
-        </li>
-      </ul>
-      <div class="empty-div"></div>
-      <div class="brand">
-        <h3 class="logo">MENACO</h3>
-      </div>
-    </nav>
-    <div class="modal hidden">
-      <button class="close-modal">&times;</button>
-      <h1 class="modal-heading">About</h1>
-      <p class="modal-info">
-        Welcome to the MENACO project. This project aims at educating students
-        and individuals about the Middle East and North Africa through an easily
-        navigable interface. More specifically, this project currently lists the
-        total population, majority religion, and gross domestic product (GDP) of
-        a given country. All statistics are available from
-        <a href="https://www.cia.gov/the-world-factbook/" target="_blank"
-          >CIA World Factbook</a
-        >.
-      </p>
-    </div>
-    <div class="overlay hidden"></div>
-    <div class="container">
-      <section class="box" id="stats">
-        <div class="state-box">
-          <h1 class="state">Country</h1>
-        </div>
-        <div class="stats-box">
-          <div class="info pop-box">
-            <p class="pop-label">Population:</p>
-            <p class="pop-stat">0</p>
-          </div>
-          <div class="info rel-box">
-            <p class="rel-label">Religion:</p>
-            <p class="rel-stat">None</p>
-          </div>
-          <div class="info gdp-box">
-            <p class="gdp-label">GDP:</p>
-            <p class="gdp">$<span class="gdp-stat">0</span></p>
-          </div>
-        </div>
-      </section>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-      <section class="box" id="choice">
-        <h3 class="section-heading">Please select a state:</h3>
-        <div class="countries-box">
-          <button class="state-btn" id="af">Afghanistan</button>
-          <button class="state-btn" id="bh">Bahrain</button>
-          <button class="state-btn" id="eg">Egypt</button>
-          <button class="state-btn" id="ir">Iran</button>
-          <button class="state-btn" id="iq">Iraq</button>
-          <button class="state-btn" id="il">Israel</button>
-          <button class="state-btn" id="jo">Jordan</button>
-          <button class="state-btn" id="lb">Libya</button>
-          <button class="state-btn" id="om">Oman</button>
-          <button class="state-btn" id="qa">Qatar</button>
-          <button class="state-btn" id="sa">Saudi Arabia</button>
-          <button class="state-btn" id="sd">Sudan</button>
-          <button class="state-btn" id="sy">Syria</button>
-          <button class="state-btn" id="tr">Turkey</button>
-          <button class="state-btn" id="ae">United Arab Emirates</button>
+    <meta name="description" content="MENACO — An educational geopolitical platform exploring Middle Eastern and North African countries, history, and national data.">
+
+    <title>MENACO | Geopolitical Overview</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- SIDEBAR NAVIGATION -->
+    <aside class="sidebar">
+
+        <a href="#" class="brand" aria-label="MENACO home">
+            <span class="brand-mark">M</span>
+            <span class="brand-name">MENACO</span>
+        </a>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="sidebar-nav" aria-label="Main navigation">
+
+            <a href="#overview" class="nav-link active" data-section="overview">
+                <span class="nav-icon">◫</span>
+                Overview
+            </a>
+
+            <a href="#countries" class="nav-link" data-section="countries">
+                <span class="nav-icon">◎</span>
+                Countries
+            </a>
+
+            <a href="#statistics" class="nav-link" data-section="statistics">
+                <span class="nav-icon">▥</span>
+                Statistics
+            </a>
+
+            <a href="#history" class="nav-link" data-section="history">
+                <span class="nav-icon">◷</span>
+                History
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button class="nav-link about-trigger" id="about-button">
+                <span class="nav-icon">ⓘ</span>
+                About MENACO
+            </button>
+
+            <div class="sidebar-version">
+                <span>MENACO</span>
+                <span>Sunset | Version 2.0</span>
+            </div>
         </div>
-      </section>
+
+    </aside>
+
+
+    <!-- MAIN APPLICATION -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div class="breadcrumb">
+                <span>MENACO</span>
+                <span class="breadcrumb-divider">/</span>
+                <span id="breadcrumb-current">Overview</span>
+            </div>
+
+            <div class="topbar-right">
+                <span class="status-indicator"></span>
+                <span class="status-text">Educational platform</span>
+            </div>
+
+        </header>
+
+
+        <!-- OVERVIEW SECTION -->
+        <section class="page-section" id="overview">
+
+            <div class="page-heading">
+                <div>
+                    <p class="eyebrow">GEOPOLITICAL RESEARCH & EDUCATION</p>
+                    <h1>Global Overview</h1>
+                    <p class="page-description">
+                        Explore the political, economic, geographic, and
+                        historical landscape of the Middle East and North Africa.
+                    </p>
+                </div>
+            </div>
+
+
+            <!-- SUMMARY CARDS -->
+            <div class="summary-grid">
+
+                <article class="summary-card">
+                    <div class="summary-icon">◎</div>
+                    <p class="summary-label">Countries</p>
+                    <h2 id="country-count">16</h2>
+                    <span class="summary-note">In initial directory</span>
+                </article>
+
+                <article class="summary-card">
+                    <div class="summary-icon">⌖</div>
+                    <p class="summary-label">Geographic focus</p>
+                    <h2>MENA</h2>
+                    <span class="summary-note">Initial coverage area</span>
+                </article>
+
+                <article class="summary-card">
+                    <div class="summary-icon">▤</div>
+                    <p class="summary-label">Data categories</p>
+                    <h2>05</h2>
+                    <span class="summary-note">Planned profile categories</span>
+                </article>
+
+            </div>
+
+
+            <!-- FEATURED CONTENT -->
+            <div class="content-grid">
+
+                <article class="panel regional-panel">
+
+                    <div class="panel-heading">
+                        <div>
+                            <p class="eyebrow">REGIONAL EXPLORATION</p>
+                            <h2>Middle East & North Africa</h2>
+                        </div>
+
+                        <span class="panel-tag">MENA</span>
+                    </div>
+
+                    <div class="map-placeholder">
+                        <div class="map-overlay">
+                            <span class="map-marker">MENA</span>
+                            <p>Regional geographic visualization</p>
+                            <span class="map-caption">
+                                Interactive mapping planned for a future milestone.
+                            </span>
+                        </div>
+                    </div>
+
+                    <p class="panel-description">
+                        Explore the countries and geographic regions that
+                        shape the political and economic landscape of MENA.
+                    </p>
+
+                    <button class="primary-button" data-navigate="countries">
+                        Explore Countries
+                        <span>→</span>
+                    </button>
+
+                </article>
+
+
+                <article class="panel introduction-panel">
+
+                    <p class="eyebrow">ABOUT THE PROJECT</p>
+                    <h2>Understanding the region</h2>
+
+                    <p>
+                        MENACO is an educational geopolitical platform
+                        designed to help users understand countries through
+                        real-world information and historical context.
+                    </p>
+
+                    <div class="feature-item">
+                        <span class="feature-icon">01</span>
+                        <div>
+                            <h3>National Profiles</h3>
+                            <p>Explore political, economic, and demographic information.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <span class="feature-icon">02</span>
+                        <div>
+                            <h3>Historical Context</h3>
+                            <p>Understand the historical developments shaping the region.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <span class="feature-icon">03</span>
+                        <div>
+                            <h3>Geopolitical Analysis</h3>
+                            <p>Examine regional relationships and national interests.</p>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- COUNTRY PREVIEW -->
+            <section class="panel country-preview">
+
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">COUNTRY DIRECTORY</p>
+                        <h2>Explore Countries</h2>
+                    </div>
+
+                    <button class="text-button" data-navigate="countries">
+                        View all countries →
+                    </button>
+                </div>
+
+                <div class="preview-grid" id="overview-countries"></div>
+
+            </section>
+
+        </section>
+
+
+        <!-- COUNTRY DIRECTORY SECTION -->
+        <section class="page-section hidden" id="countries">
+
+            <div class="page-heading">
+                <div>
+                    <p class="eyebrow">NATIONAL EXPLORATION</p>
+                    <h1>Country Directory</h1>
+                    <p class="page-description">
+                        Browse countries and explore their national profiles.
+                    </p>
+                </div>
+            </div>
+
+            <div class="directory-controls">
+
+                <label class="search-box">
+                    <span>⌕</span>
+                    <input
+                        type="search"
+                        id="country-search"
+                        placeholder="Search countries..."
+                        aria-label="Search countries"
+                    >
+                </label>
+
+                <label class="filter-box">
+                    <span class="sr-only">Filter by region</span>
+                    <select id="region-filter">
+                        <option value="all">All regions</option>
+                        <option value="North Africa">North Africa</option>
+                        <option value="Levant">Levant</option>
+                        <option value="Gulf">Gulf</option>
+                        <option value="West Asia">West Asia</option>
+                        <option value="South/Central Asia">South/Central Asia</option>
+                    </select>
+                </label>
+
+            </div>
+
+            <p class="results-label" id="results-count"></p>
+
+            <div class="country-grid" id="country-grid"></div>
+
+            <p class="empty-state hidden" id="empty-state">
+                No countries match your search.
+            </p>
+
+        </section>
+
+
+        <!-- STATISTICS SECTION -->
+        <section class="page-section hidden" id="statistics">
+
+            <div class="page-heading">
+                <div>
+                    <p class="eyebrow">NATIONAL INDICATORS</p>
+                    <h1>Country Statistics</h1>
+                    <p class="page-description">
+                        Review the available legacy statistics for a selected country.
+                    </p>
+                </div>
+            </div>
+
+            <div class="panel statistics-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">SELECTED COUNTRY</p>
+                        <h2 id="selected-country">No country selected</h2>
+                    </div>
+
+                    <button class="secondary-button" id="reset-button">
+                        Reset selection
+                    </button>
+                </div>
+
+                <div class="stats-grid">
+
+                    <article class="stat-card">
+                        <p>Population</p>
+                        <h2 id="population-stat">—</h2>
+                        <span>Legacy value · Year unverified</span>
+                    </article>
+
+                    <article class="stat-card">
+                        <p>Majority religion</p>
+                        <h2 id="religion-stat">—</h2>
+                        <span>Legacy description · Source unverified</span>
+                    </article>
+
+                    <article class="stat-card">
+                        <p>GDP</p>
+                        <h2 id="gdp-stat">—</h2>
+                        <span>Legacy value · Year/method unverified</span>
+                    </article>
+
+                </div>
+
+                <div class="data-notice">
+                    <strong>Data verification notice</strong>
+                    <p>
+                        These values are retained from MENACO's original
+                        dataset. They have not yet been verified against
+                        their original sources or reporting periods.
+                        They should not be interpreted as current statistics.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- HISTORY SECTION -->
+        <section class="page-section hidden" id="history">
+
+            <div class="page-heading">
+                <div>
+                    <p class="eyebrow">HISTORICAL CONTEXT</p>
+                    <h1>Regional History</h1>
+                    <p class="page-description">
+                        Historical research and regional timelines will be
+                        developed in a future milestone.
+                    </p>
+                </div>
+            </div>
+
+            <article class="panel empty-panel">
+                <div class="empty-icon">◷</div>
+                <h2>Historical research coming soon</h2>
+                <p>
+                    This section will eventually explore major political,
+                    economic, and historical developments across MENA.
+                </p>
+            </article>
+
+        </section>
+
+
+        <footer class="footer">
+            <span>© <span id="current-year"></span> MENACO</span>
+            <span>Educational Geopolitical Platform</span>
+            <span>Sunset | Version 2.0</span>
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- ABOUT MODAL -->
+<div class="modal-backdrop hidden" id="modal-backdrop">
+
+    <div class="modal" role="dialog" aria-modal="true"
+         aria-labelledby="modal-title">
+
+        <button class="modal-close" id="close-modal"
+                aria-label="Close modal">&times;</button>
+
+        <p class="eyebrow">ABOUT THE PROJECT</p>
+
+        <h2 id="modal-title">About MENACO</h2>
+
+        <p>
+            MENACO is an educational geopolitical platform focused on
+            understanding the Middle East and North Africa through
+            real-world information, national indicators, and historical
+            context.
+        </p>
+
+        <p>
+            The project aims to provide an accessible environment for
+            exploring countries, understanding regional developments,
+            and learning about international affairs.
+        </p>
+
+        <button class="primary-button" id="modal-done">
+            Close
+        </button>
+
     </div>
 
-    <footer class="footer">
-      <div class="footer-container">
-        <div class="author-box">
-          <p class="author-label">
-            &copy; <span class="year">Year</span> Wags39. All rights reserved.
-          </p>
-        </div>
-        <div class="app-box">
-          <p class="app-label">Middle East & North Africa Countries Overview</p>
-        </div>
-        <div class="version-box">
-          <p class="version-label">version 1.1</p>
-        </div>
-      </div>
-    </footer>
-    <script src="script.js"></script>
-  </body>
+</div>
+
+</body>
 </html>
