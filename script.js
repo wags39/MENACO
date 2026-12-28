@@ -22,7 +22,54 @@ const countries = [
             population: "49.47M",
             majorityReligion: "Sunni",
             gdp: "$83.238 billion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "bh",
@@ -36,7 +83,54 @@ const countries = [
             population: "1.57M",
             majorityReligion: "Muslim",
             gdp: "$93.937 billion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "eg",
@@ -50,7 +144,54 @@ const countries = [
             population: "112.87M",
             majorityReligion: "Sunni",
             gdp: "$1.958 trillion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "ir",
@@ -64,7 +205,54 @@ const countries = [
             population: "89.18M",
             majorityReligion: "Shia",
             gdp: "$1.486 trillion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "iq",
@@ -78,7 +266,54 @@ const countries = [
             population: "42.92M",
             majorityReligion: "Shia",
             gdp: "$585.887 billion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "il",
@@ -93,7 +328,54 @@ const countries = [
             population: "9.40M",
             majorityReligion: "Jewish",
             gdp: "$472.177 billion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "jo",
@@ -107,7 +389,54 @@ const countries = [
             population: "11.31M",
             majorityReligion: "Sunni",
             gdp: "$109.986 billion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "lb",
@@ -121,7 +450,54 @@ const countries = [
             population: "5.36M",
             majorityReligion: "Muslim",
             gdp: "$65.415 billion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "ly",
@@ -135,7 +511,54 @@ const countries = [
             population: "7.36M",
             majorityReligion: "Sunni",
             gdp: "$90.609 billion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "om",
@@ -149,7 +572,54 @@ const countries = [
             population: "3.97M",
             majorityReligion: "Muslim",
             gdp: "$193.591 billion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "qa",
@@ -163,7 +633,54 @@ const countries = [
             population: "2.57M",
             majorityReligion: "Muslim",
             gdp: "$317.064 billion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "sa",
@@ -177,7 +694,54 @@ const countries = [
             population: "36.54M",
             majorityReligion: "Sunni",
             gdp: "$2.213 trillion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "sd",
@@ -191,7 +755,54 @@ const countries = [
             population: "50.47M",
             majorityReligion: "Sunni",
             gdp: "$94.42 billion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "sy",
@@ -205,7 +816,54 @@ const countries = [
             population: "24.26M",
             majorityReligion: "Sunni",
             gdp: "$98.858 billion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "tr",
@@ -222,7 +880,54 @@ const countries = [
             population: "84.63M",
             majorityReligion: "Sunni",
             gdp: "$3.018 trillion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     },
     {
         id: "ae",
@@ -236,7 +941,54 @@ const countries = [
             population: "10.09M",
             majorityReligion: "Muslim",
             gdp: "$745.994 billion"
+        },
+        statistics: {
+    economic: {
+        gdp: {
+            value: null,
+            unit: "USD",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        },
+
+        inflation: {
+            value: null,
+            unit: "percent",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
         }
+    },
+
+    demographic: {
+        population: {
+            value: null,
+            unit: "people",
+            year: null,
+            source: null,
+            sourceUrl: null,
+            accessDate: null,
+            methodology: null,
+            status: "unverified",
+            notes: null
+        }
+    },
+
+    military: {},
+
+    political: {},
+
+    social: {}
+},
     }
 ];
 
@@ -544,6 +1296,8 @@ function renderCountryDirectory() {
 }
 
 
+
+
 function updateRegionFilterOptions() {
 
     const selectedRegion = regionFilter.value;
@@ -644,6 +1398,59 @@ function setupSearch() {
 /* =========================================
    COUNTRY SELECTION
 ========================================= */
+function getIndicatorDisplay(indicator, legacyValue, legacyDescription) {
+
+    const acceptedStatuses = [
+        "verified",
+        "estimated",
+        "provisional",
+        "disputed"
+    ];
+
+    if (
+        !indicator ||
+        indicator.value === null ||
+        indicator.value === undefined ||
+        indicator.value === "" ||
+        !acceptedStatuses.includes(indicator.status)
+    ) {
+        return {
+            value: legacyValue || "—",
+            meta: legacyDescription
+        };
+    }
+
+    let displayValue = indicator.value;
+
+    if (typeof displayValue === "number") {
+
+        if (indicator.unit === "USD") {
+            displayValue = new Intl.NumberFormat("en-US", {
+                style: "currency",
+                currency: "USD",
+                notation: "compact",
+                maximumFractionDigits: 2
+            }).format(displayValue);
+
+        } else if (indicator.unit === "people") {
+            displayValue = displayValue.toLocaleString("en-US");
+
+        } else if (indicator.unit === "percent") {
+            displayValue = `${displayValue}%`;
+        }
+    }
+
+    const metadata = [
+        indicator.year ? `Year: ${indicator.year}` : null,
+        indicator.source || null,
+        `Status: ${indicator.status}`
+    ].filter(Boolean);
+
+    return {
+        value: displayValue,
+        meta: metadata.join(" · ")
+    };
+}
 
 function selectCountry(countryId) {
 
@@ -660,11 +1467,39 @@ function selectCountry(countryId) {
 
     selectedCountry.textContent = country.name;
 
-    populationStat.textContent = country.legacyStatistics.population;
+    // Population
+    const population = getIndicatorDisplay(
+        country.statistics?.demographic?.population,
+        country.legacyStatistics.population,
+        "Legacy value · Year unverified"
+    );
 
-    religionStat.textContent = country.legacyStatistics.majorityReligion;
+    populationStat.textContent = population.value;
 
-    gdpStat.textContent = country.legacyStatistics.gdp;
+    document.getElementById("population-meta").textContent =
+        population.meta;
+
+
+    // Majority Religion
+    religionStat.textContent =
+        country.legacyStatistics.majorityReligion;
+
+    document.getElementById("religion-meta").textContent =
+        "Legacy description · Source unverified";
+
+
+    // GDP
+    const gdp = getIndicatorDisplay(
+        country.statistics?.economic?.gdp,
+        country.legacyStatistics.gdp,
+        "Legacy value · Year/method unverified"
+    );
+
+    gdpStat.textContent = gdp.value;
+
+    document.getElementById("gdp-meta").textContent =
+        gdp.meta;
+
 
     renderCountryDirectory();
 
@@ -828,3 +1663,61 @@ function setupModal() {
 ========================================= */
 
 navigateToSection("overview");
+
+
+
+/*function validateCountryStatistics() {
+    const categories = [
+        "economic",
+        "demographic",
+        "military",
+        "political",
+        "social"
+    ];
+
+    const requiredFields = [
+        "value",
+        "unit",
+        "year",
+        "source",
+        "sourceUrl",
+        "accessDate",
+        "methodology",
+        "status",
+        "notes"
+    ];
+
+    countries.forEach(country => {
+        categories.forEach(category => {
+            if (!country.statistics?.[category]) {
+                console.error(
+                    `${country.name}: Missing ${category} category`
+                );
+            }
+        });
+
+        ["gdp", "inflation"].forEach(indicator => {
+            const record = country.statistics.economic[indicator];
+
+            requiredFields.forEach(field => {
+                if (!(field in record)) {
+                    console.error(
+                        `${country.name}: ${indicator} missing ${field}`
+                    );
+                }
+            });
+        });
+
+        const population = country.statistics.demographic.population;
+
+        requiredFields.forEach(field => {
+            if (!(field in population)) {
+                console.error(
+                    `${country.name}: population missing ${field}`
+                );
+            }
+        });
+    });
+
+    console.log("Statistical schema validation complete.");
+}*/
