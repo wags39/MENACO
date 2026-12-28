@@ -231,7 +231,9 @@ const countrySearch = document.querySelector("#country-search");
 
 const regionFilter = document.querySelector("#region-filter");
 
-const countrySort = document.querySelector("#country-sort")
+const countrySort = document.querySelector("#country-sort");
+
+const clearFilterButton = document.querySelector("#clear-filters");
 
 const resultsCount = document.querySelector("#results-count");
 
@@ -496,6 +498,23 @@ function renderCountryDirectory() {
 
 }
 
+    function clearDirectoryFilters() {
+
+    // Clear search
+    countrySearch.value = "";
+
+    // Reset region
+    regionFilter.value = "all";
+
+    // Reset sorting
+    countrySort.value = "name-asc";
+
+    // Refresh directory
+    renderCountryDirectory();
+
+}
+
+
 function updateRegionFilterOptions() {
 
     const selectedRegion = regionFilter.value;
@@ -583,6 +602,11 @@ function setupSearch() {
     countrySort.addEventListener(
         "change",
         renderCountryDirectory
+    );
+
+    clearFilterButton.addEventListener(
+        "click",
+        clearDirectoryFilters
     );
 
 }
