@@ -12,133 +12,212 @@ const countries = [
     {
         id: "af",
         name: "Afghanistan",
+        officialName: null,
+        capital: null,
         region: "South/Central Asia",
-        population: "49.47M",
-        religion: "Sunni",
-        gdp: "$83.238 billion"
+        isoCode: "AF",
+        legacyStatistics: {
+            population: "49.47M",
+            majorityReligion: "Sunni",
+            gdp: "$83.238 billion"
+        }
     },
     {
         id: "bh",
         name: "Bahrain",
+        officialName: null,
+        capital: null,
         region: "Gulf",
-        population: "1.57M",
-        religion: "Muslim",
-        gdp: "$93.937 billion"
+        isoCode: "BH",
+        legacyStatistics: {
+            population: "1.57M",
+            majorityReligion: "Muslim",
+            gdp: "$93.937 billion"
+        }
     },
     {
         id: "eg",
         name: "Egypt",
+        officialName: null,
+        capital: null,
         region: "North Africa",
-        population: "112.87M",
-        religion: "Sunni",
-        gdp: "$1.958 trillion"
+        isoCode: "EG",
+        legacyStatistics: {
+            population: "112.87M",
+            majorityReligion: "Sunni",
+            gdp: "$1.958 trillion"
+        }
     },
     {
         id: "ir",
         name: "Iran",
+        officialName: null,
+        capital: null,
         region: "West Asia",
-        population: "89.18M",
-        religion: "Shia",
-        gdp: "$1.486 trillion"
+        isoCode: "IR",
+        legacyStatistics: {
+            population: "89.18M",
+            majorityReligion: "Shia",
+            gdp: "$1.486 trillion"
+        }
     },
     {
         id: "iq",
         name: "Iraq",
+        officialName: null,
+        capital: null,
         region: "West Asia",
-        population: "42.92M",
-        religion: "Shia",
-        gdp: "$585.887 billion"
+        isoCode: "IQ",
+        legacyStatistics: {
+            population: "42.92M",
+            majorityReligion: "Shia",
+            gdp: "$585.887 billion"
+        }
     },
     {
         id: "il",
         name: "Israel",
+        officialName: null,
+        capital: null,
         region: "Levant",
-        population: "9.40M",
-        religion: "Jewish",
-        gdp: "$472.177 billion"
+        isoCode: "IL",
+        legacyStatistics: {
+            population: "9.40M",
+            majorityReligion: "Jewish",
+            gdp: "$472.177 billion"
+        }
     },
     {
         id: "jo",
         name: "Jordan",
+        officialName: null,
+        capital: null,
         region: "Levant",
-        population: "11.31M",
-        religion: "Sunni",
-        gdp: "$109.986 billion"
+        isoCode: "JO",
+        legacyStatistics: {
+            population: "11.31M",
+            majorityReligion: "Sunni",
+            gdp: "$109.986 billion"
+        }
     },
     {
         id: "lb",
         name: "Lebanon",
+        officialName: null,
+        capital: null,
         region: "Levant",
-        population: "5.36M",
-        religion: "Muslim",
-        gdp: "$65.415 billion"
+        isoCode: "LB",
+        legacyStatistics: {
+            population: "5.36M",
+            majorityReligion: "Muslim",
+            gdp: "$65.415 billion"
+        }
     },
     {
         id: "ly",
         name: "Libya",
+        officialName: null,
+        capital: null,
         region: "North Africa",
-        population: "7.36M",
-        religion: "Sunni",
-        gdp: "$90.609 billion"
+        isoCode: "LY",
+        legacyStatistics: {
+            population: "7.36M",
+            majorityReligion: "Sunni",
+            gdp: "$90.609 billion"
+        }
     },
     {
         id: "om",
         name: "Oman",
+        officialName: null,
+        capital: null,
         region: "Gulf",
-        population: "3.97M",
-        religion: "Muslim",
-        gdp: "$193.591 billion"
+        isoCode: "OM",
+        legacyStatistics: {
+            population: "3.97M",
+            majorityReligion: "Muslim",
+            gdp: "$193.591 billion"
+        }
     },
     {
         id: "qa",
         name: "Qatar",
+        officialName: null,
+        capital: null,
         region: "Gulf",
-        population: "2.57M",
-        religion: "Muslim",
-        gdp: "$317.064 billion"
+        isoCode: "QA",
+        legacyStatistics: {
+            population: "2.57M",
+            majorityReligion: "Muslim",
+            gdp: "$317.064 billion"
+        }
     },
     {
         id: "sa",
         name: "Saudi Arabia",
+        officialName: null,
+        capital: null,
         region: "Gulf",
-        population: "36.54M",
-        religion: "Sunni",
-        gdp: "$2.213 trillion"
+        isoCode: "SA",
+        legacyStatistics: {
+            population: "36.54M",
+            majorityReligion: "Sunni",
+            gdp: "$2.213 trillion"
+        }
     },
     {
         id: "sd",
         name: "Sudan",
+        officialName: null,
+        capital: null,
         region: "North Africa",
-        population: "50.47M",
-        religion: "Sunni",
-        gdp: "$94.42 billion"
+        isoCode: "SD",
+        legacyStatistics: {
+            population: "50.47M",
+            majorityReligion: "Sunni",
+            gdp: "$94.42 billion"
+        }
     },
     {
         id: "sy",
         name: "Syria",
+        officialName: null,
+        capital: null,
         region: "Levant",
-        population: "24.26M",
-        religion: "Sunni",
-        gdp: "$98.858 billion"
+        isoCode: "SY",
+        legacyStatistics: {
+            population: "24.26M",
+            majorityReligion: "Sunni",
+            gdp: "$98.858 billion"
+        }
     },
     {
         id: "tr",
         name: "Turkey",
+        officialName: null,
+        capital: null,
         region: "West Asia",
-        population: "84.63M",
-        religion: "Sunni",
-        gdp: "$3.018 trillion"
+        isoCode: "TR",
+        legacyStatistics: {
+            population: "84.63M",
+            majorityReligion: "Sunni",
+            gdp: "$3.018 trillion"
+        }
     },
     {
         id: "ae",
         name: "United Arab Emirates",
+        officialName: null,
+        capital: null,
         region: "Gulf",
-        population: "10.09M",
-        religion: "Muslim",
-        gdp: "$745.994 billion"
+        isoCode: "AE",
+        legacyStatistics: {
+            population: "10.09M",
+            majorityReligion: "Muslim",
+            gdp: "$745.994 billion"
+        }
     }
 ];
-
 
 /* =========================================
    DOM ELEMENTS
@@ -366,11 +445,11 @@ function selectCountry(countryId) {
 
     selectedCountry.textContent = country.name;
 
-    populationStat.textContent = country.population;
+    populationStat.textContent = country.legacyStatistics.population;
 
-    religionStat.textContent = country.religion;
+    religionStat.textContent = country.legacyStatistics.majorityReligion;
 
-    gdpStat.textContent = country.gdp;
+    gdpStat.textContent = country.legacyStatistics.gdp;
 
     renderCountryDirectory();
 
