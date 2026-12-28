@@ -12,8 +12,8 @@ const countries = [
     {
         id: "af",
         name: "Afghanistan",
-        officialName: null,
-        capital: null,
+        officialName: "Islamic Republic of Afghanistan",
+        capital: "Kabul",
         region: "South/Central Asia",
         isoCode: "AF",
         legacyStatistics: {
@@ -25,8 +25,8 @@ const countries = [
     {
         id: "bh",
         name: "Bahrain",
-        officialName: null,
-        capital: null,
+        officialName: "Kingdom of Bahrain",
+        capital: "Manama",
         region: "Gulf",
         isoCode: "BH",
         legacyStatistics: {
@@ -38,8 +38,8 @@ const countries = [
     {
         id: "eg",
         name: "Egypt",
-        officialName: null,
-        capital: null,
+        officialName: "Arab Republic of Egypt",
+        capital: "Cairo",
         region: "North Africa",
         isoCode: "EG",
         legacyStatistics: {
@@ -51,8 +51,8 @@ const countries = [
     {
         id: "ir",
         name: "Iran",
-        officialName: null,
-        capital: null,
+        officialName: "Islamic Republic of Iran",
+        capital: "Tehran",
         region: "West Asia",
         isoCode: "IR",
         legacyStatistics: {
@@ -64,8 +64,8 @@ const countries = [
     {
         id: "iq",
         name: "Iraq",
-        officialName: null,
-        capital: null,
+        officialName: "Republic of Iraq",
+        capital: "Baghdad",
         region: "West Asia",
         isoCode: "IQ",
         legacyStatistics: {
@@ -77,8 +77,8 @@ const countries = [
     {
         id: "il",
         name: "Israel",
-        officialName: null,
-        capital: null,
+        officialName: "State of Israel",
+        capital: "Jerusalem*",
         region: "Levant",
         isoCode: "IL",
         legacyStatistics: {
@@ -90,8 +90,8 @@ const countries = [
     {
         id: "jo",
         name: "Jordan",
-        officialName: null,
-        capital: null,
+        officialName: "Hashemite Kingdom of Jordan",
+        capital: "Amman",
         region: "Levant",
         isoCode: "JO",
         legacyStatistics: {
@@ -103,8 +103,8 @@ const countries = [
     {
         id: "lb",
         name: "Lebanon",
-        officialName: null,
-        capital: null,
+        officialName: "Lebanese Republic",
+        capital: "Beruit",
         region: "Levant",
         isoCode: "LB",
         legacyStatistics: {
@@ -116,8 +116,8 @@ const countries = [
     {
         id: "ly",
         name: "Libya",
-        officialName: null,
-        capital: null,
+        officialName: "State of Libya",
+        capital: "Tripoli",
         region: "North Africa",
         isoCode: "LY",
         legacyStatistics: {
@@ -129,8 +129,8 @@ const countries = [
     {
         id: "om",
         name: "Oman",
-        officialName: null,
-        capital: null,
+        officialName: "Sultanate of Oman",
+        capital: "Muscat",
         region: "Gulf",
         isoCode: "OM",
         legacyStatistics: {
@@ -142,8 +142,8 @@ const countries = [
     {
         id: "qa",
         name: "Qatar",
-        officialName: null,
-        capital: null,
+        officialName: "State of Qatar",
+        capital: "Doha",
         region: "Gulf",
         isoCode: "QA",
         legacyStatistics: {
@@ -155,8 +155,8 @@ const countries = [
     {
         id: "sa",
         name: "Saudi Arabia",
-        officialName: null,
-        capital: null,
+        officialName: "Kingdom of Saudi Arabia",
+        capital: "Riyadh",
         region: "Gulf",
         isoCode: "SA",
         legacyStatistics: {
@@ -168,8 +168,8 @@ const countries = [
     {
         id: "sd",
         name: "Sudan",
-        officialName: null,
-        capital: null,
+        officialName: "Republic of the Sudan",
+        capital: "Khartoum",
         region: "North Africa",
         isoCode: "SD",
         legacyStatistics: {
@@ -181,8 +181,8 @@ const countries = [
     {
         id: "sy",
         name: "Syria",
-        officialName: null,
-        capital: null,
+        officialName: "Syrian Arab Republic",
+        capital: "Damascus",
         region: "Levant",
         isoCode: "SY",
         legacyStatistics: {
@@ -194,8 +194,8 @@ const countries = [
     {
         id: "tr",
         name: "Turkey",
-        officialName: null,
-        capital: null,
+        officialName: "Republic of Türkiye",
+        capital: "Ankara",
         region: "West Asia",
         isoCode: "TR",
         legacyStatistics: {
@@ -207,8 +207,8 @@ const countries = [
     {
         id: "ae",
         name: "United Arab Emirates",
-        officialName: null,
-        capital: null,
+        officialName: "United Arab Emirates",
+        capital: "Abu Dhabi",
         region: "Gulf",
         isoCode: "AE",
         legacyStatistics: {
@@ -308,13 +308,15 @@ function createCountryCard(country, preview = false) {
 
     button.type = "button";
 
-    button.className = "country-card";
+    button.className = preview
+        ? "country-card country-card--preview"
+        : "country-card";
 
     button.dataset.countryId = country.id;
 
     button.setAttribute(
         "aria-label",
-        `Select ${country.name}`
+        `Select ${country.name}, capital ${country.capital}`
     );
 
     if (country.id === selectedCountryId) {
@@ -324,24 +326,82 @@ function createCountryCard(country, preview = false) {
         button.setAttribute("aria-pressed", "false");
     }
 
+    // Country identity section
+    const identity = document.createElement("div");
+
+    identity.className = "country-card__identity";
+
+    // Country flag
+    const flag = document.createElement("img");
+
+    flag.className = "country-card__flag";
+
+    flag.src =
+        `https://flagcdn.com/w80/${country.isoCode.toLowerCase()}.png`;
+
+    flag.alt = `Flag of ${country.name}`;
+
+    flag.loading = "lazy";
+
+    flag.width = 48;
+
+    flag.height = 32;
+
+    flag.addEventListener("error", () => {
+        flag.hidden = true;
+    });
+
+    // Country name and official name
+    const nameContainer = document.createElement("div");
+
+    nameContainer.className = "country-card__names";
+
     const name = document.createElement("strong");
+
+    name.className = "country-card__name";
 
     name.textContent = country.name;
 
+    const officialName = document.createElement("span");
+
+    officialName.className = "country-card__official-name";
+
+    officialName.textContent =
+        country.officialName || "Official name unavailable";
+
+    nameContainer.append(name, officialName);
+
+    identity.append(flag, nameContainer);
+
+    // Country information
+    const details = document.createElement("div");
+
+    details.className = "country-card__details";
+
+    const capital = document.createElement("span");
+
+    capital.className = "country-card__capital";
+
+    capital.textContent = `Capital: ${country.capital || "Not available"}`;
+
     const region = document.createElement("span");
+
+    region.className = "country-card__region";
 
     region.textContent = country.region;
 
-    button.append(name, region);
+    details.append(capital, region);
 
+    // Append card sections
+    button.append(identity, details);
+
+    // Preserve existing selection functionality
     button.addEventListener("click", () => {
         selectCountry(country.id);
     });
 
     return button;
-
 }
-
 
 function renderCountryDirectory() {
 
@@ -353,9 +413,14 @@ function renderCountryDirectory() {
 
     const filteredCountries = countries.filter(country => {
 
-        const matchesSearch = country.name
-            .toLowerCase()
-            .includes(searchTerm);
+        const matchesSearch = [
+            country.name,
+            country.officialName,
+            country.capital,
+            country.region
+        ].some(value =>
+            value && value.toLowerCase().includes(searchTerm)
+        );
 
         const matchesRegion =
             selectedRegion === "all" ||

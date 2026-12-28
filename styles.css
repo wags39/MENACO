@@ -1046,3 +1046,163 @@ a {
     }
 
 }
+
+/* =========================================
+   MILESTONE 2.2 — ENHANCED COUNTRY CARDS
+========================================= */
+
+.country-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+
+    width: 100%;
+    min-height: 145px;
+
+    padding: 18px;
+
+    text-align: left;
+
+    background: #ffffff;
+
+    border: 1px solid #E2E7EC;
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+.country-card:hover {
+    border-color: #C59B50;
+
+    box-shadow: 0 5px 16px rgba(23, 42, 58, 0.08);
+
+    transform: translateY(-2px);
+}
+
+.country-card:focus-visible {
+    outline: 3px solid #368C88;
+    outline-offset: 3px;
+}
+
+.country-card.selected {
+    border: 2px solid #368C88;
+
+    background: #F2F8F7;
+}
+
+/* Country identity */
+
+.country-card__identity {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.country-card__flag {
+    width: 48px;
+    height: 32px;
+
+    flex-shrink: 0;
+
+    object-fit: cover;
+
+    border: 1px solid #E2E7EC;
+    border-radius: 4px;
+
+    background: #F3F5F7;
+}
+
+.country-card__names {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    min-width: 0;
+}
+
+.country-card__name {
+    color: #172A3A;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    line-height: 1.4;
+}
+
+.country-card__official-name {
+    color: #718096;
+
+    font-size: 11px;
+
+    line-height: 1.4;
+}
+
+/* Country details */
+
+.country-card__details {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+    padding-top: 12px;
+
+    border-top: 1px solid #E2E7EC;
+}
+
+.country-card__capital {
+    color: #526477;
+
+    font-size: 12px;
+}
+
+.country-card__region {
+    align-self: flex-start;
+
+    padding: 4px 9px;
+
+    color: #368C88;
+
+    background: #EAF4F3;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* Overview preview cards */
+
+.country-card--preview {
+    min-height: 125px;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 600px) {
+
+    .country-card {
+        padding: 14px;
+        gap: 14px;
+    }
+
+    .country-card__flag {
+        width: 40px;
+        height: 27px;
+    }
+
+    .country-card__name {
+        font-size: 14px;
+    }
+
+    .country-card__official-name {
+        font-size: 10px;
+    }
+
+}
