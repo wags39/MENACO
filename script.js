@@ -12,10 +12,12 @@ const countries = [
     {
         id: "af",
         name: "Afghanistan",
-        officialName: "Islamic Republic of Afghanistan",
+        officialName: "Afghanistan",
+        deFactoAuthority: "Islamic Emirate of Afghanistan",
         capital: "Kabul",
         region: "South/Central Asia",
         isoCode: "AF",
+        aliases: ["Islamic Emirate of Afghanistan"],
         legacyStatistics: {
             population: "49.47M",
             majorityReligion: "Sunni",
@@ -29,6 +31,7 @@ const countries = [
         capital: "Manama",
         region: "Gulf",
         isoCode: "BH",
+        aliases: [],
         legacyStatistics: {
             population: "1.57M",
             majorityReligion: "Muslim",
@@ -42,6 +45,7 @@ const countries = [
         capital: "Cairo",
         region: "North Africa",
         isoCode: "EG",
+        aliases: [],
         legacyStatistics: {
             population: "112.87M",
             majorityReligion: "Sunni",
@@ -55,6 +59,7 @@ const countries = [
         capital: "Tehran",
         region: "West Asia",
         isoCode: "IR",
+        aliases: [],
         legacyStatistics: {
             population: "89.18M",
             majorityReligion: "Shia",
@@ -68,6 +73,7 @@ const countries = [
         capital: "Baghdad",
         region: "West Asia",
         isoCode: "IQ",
+        aliases: [],
         legacyStatistics: {
             population: "42.92M",
             majorityReligion: "Shia",
@@ -78,9 +84,11 @@ const countries = [
         id: "il",
         name: "Israel",
         officialName: "State of Israel",
-        capital: "Jerusalem*",
+        capital: "Jerusalem",
+        capitalStatusNote: "Israel designates Jersualem as its capital; the city's international status remains disputed.",
         region: "Levant",
         isoCode: "IL",
+        aliases: [],
         legacyStatistics: {
             population: "9.40M",
             majorityReligion: "Jewish",
@@ -94,6 +102,7 @@ const countries = [
         capital: "Amman",
         region: "Levant",
         isoCode: "JO",
+        aliases: [],
         legacyStatistics: {
             population: "11.31M",
             majorityReligion: "Sunni",
@@ -104,9 +113,10 @@ const countries = [
         id: "lb",
         name: "Lebanon",
         officialName: "Lebanese Republic",
-        capital: "Beruit",
+        capital: "Beirut",
         region: "Levant",
         isoCode: "LB",
+        aliases: [],
         legacyStatistics: {
             population: "5.36M",
             majorityReligion: "Muslim",
@@ -120,6 +130,7 @@ const countries = [
         capital: "Tripoli",
         region: "North Africa",
         isoCode: "LY",
+        aliases: [],
         legacyStatistics: {
             population: "7.36M",
             majorityReligion: "Sunni",
@@ -133,6 +144,7 @@ const countries = [
         capital: "Muscat",
         region: "Gulf",
         isoCode: "OM",
+        aliases: [],
         legacyStatistics: {
             population: "3.97M",
             majorityReligion: "Muslim",
@@ -146,6 +158,7 @@ const countries = [
         capital: "Doha",
         region: "Gulf",
         isoCode: "QA",
+        aliases: [],
         legacyStatistics: {
             population: "2.57M",
             majorityReligion: "Muslim",
@@ -159,6 +172,7 @@ const countries = [
         capital: "Riyadh",
         region: "Gulf",
         isoCode: "SA",
+        aliases: ["KSA"],
         legacyStatistics: {
             population: "36.54M",
             majorityReligion: "Sunni",
@@ -172,6 +186,7 @@ const countries = [
         capital: "Khartoum",
         region: "North Africa",
         isoCode: "SD",
+        aliases: [],
         legacyStatistics: {
             population: "50.47M",
             majorityReligion: "Sunni",
@@ -185,6 +200,7 @@ const countries = [
         capital: "Damascus",
         region: "Levant",
         isoCode: "SY",
+        aliases: [],
         legacyStatistics: {
             population: "24.26M",
             majorityReligion: "Sunni",
@@ -193,11 +209,15 @@ const countries = [
     },
     {
         id: "tr",
-        name: "Turkey",
+        name: "Türkiye",
         officialName: "Republic of Türkiye",
         capital: "Ankara",
         region: "West Asia",
         isoCode: "TR",
+        aliases: [
+            "Turkey",
+            "Republic of Turkey"
+        ],
         legacyStatistics: {
             population: "84.63M",
             majorityReligion: "Sunni",
@@ -211,6 +231,7 @@ const countries = [
         capital: "Abu Dhabi",
         region: "Gulf",
         isoCode: "AE",
+        aliases: ["UAE", "Emirates"],
         legacyStatistics: {
             population: "10.09M",
             majorityReligion: "Muslim",
@@ -233,7 +254,7 @@ const regionFilter = document.querySelector("#region-filter");
 
 const countrySort = document.querySelector("#country-sort");
 
-const clearFilterButton = document.querySelector("#clear-filters");
+const clearFiltersButton = document.querySelector("#clear-filters");
 
 const resultsCount = document.querySelector("#results-count");
 
@@ -422,14 +443,17 @@ function renderCountryDirectory() {
     // Filter countries
     const filteredCountries = countries.filter(country => {
 
-        const matchesSearch = [
+        const searchableValues = [
             country.name,
             country.officialName,
             country.capital,
-            country.region
-        ].some(value =>
-            value && value.toLowerCase().includes(searchTerm)
-        );
+            country.region,
+            ...(country.aliases || [])
+        ];
+
+    const matchesSearch = searchableValues.some(value =>
+        value && value.toLowerCase().includes(searchTerm)
+    );
 
         const matchesRegion =
             selectedRegion === "all" ||
@@ -476,12 +500,15 @@ function renderCountryDirectory() {
         `Showing ${filteredCountries.length} of ${countries.length} countries`;
 
     // Update active-region indicator
+    // Update active-region indicator
     const activeRegionFilter =
         document.getElementById("active-region-filter");
 
-    if (selectedRegion === "all") {
+    if (activeRegionFilter) {
 
-        activeRegionFilter.textContent = "Showing all regions";
+        if (selectedRegion === "all") {
+
+            activeRegionFilter.textContent = "Showing all regions";
 
     } else {
 
@@ -489,6 +516,8 @@ function renderCountryDirectory() {
             `Active region: ${selectedRegion}`;
 
     }
+
+}
 
     // Display empty state when necessary
     emptyState.classList.toggle(
@@ -604,7 +633,7 @@ function setupSearch() {
         renderCountryDirectory
     );
 
-    clearFilterButton.addEventListener(
+    clearFiltersButton.addEventListener(
         "click",
         clearDirectoryFilters
     );
