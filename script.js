@@ -231,6 +231,8 @@ const countrySearch = document.querySelector("#country-search");
 
 const regionFilter = document.querySelector("#region-filter");
 
+const countrySort = document.querySelector("#country-sort")
+
 const resultsCount = document.querySelector("#results-count");
 
 const emptyState = document.querySelector("#empty-state");
@@ -411,6 +413,9 @@ function renderCountryDirectory() {
 
     const selectedRegion = regionFilter.value;
 
+    const sortOption = countrySort.value;
+
+    // Filter countries
     const filteredCountries = countries.filter(country => {
 
         const matchesSearch = [
@@ -430,6 +435,28 @@ function renderCountryDirectory() {
 
     });
 
+    // Sort filtered countries
+    filteredCountries.sort((a, b) => {
+
+        switch (sortOption) {
+
+            case "name-desc":
+                return b.name.localeCompare(a.name);
+
+            case "capital-asc":
+                return (a.capital || "").localeCompare(
+                    b.capital || ""
+                );
+
+            case "name-asc":
+            default:
+                return a.name.localeCompare(b.name);
+
+        }
+
+    });
+
+    // Render country cards
     countryGrid.replaceChildren();
 
     filteredCountries.forEach(country => {
@@ -440,9 +467,11 @@ function renderCountryDirectory() {
 
     });
 
+    // Update result count
     resultsCount.textContent =
         `Showing ${filteredCountries.length} of ${countries.length} countries`;
 
+    // Display empty state when necessary
     emptyState.classList.toggle(
         "hidden",
         filteredCountries.length !== 0
@@ -484,6 +513,11 @@ function setupSearch() {
     );
 
     regionFilter.addEventListener(
+        "change",
+        renderCountryDirectory
+    );
+
+    countrySort.addEventListener(
         "change",
         renderCountryDirectory
     );
