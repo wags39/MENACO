@@ -283,6 +283,8 @@ function initializeApp() {
 
     countryCount.textContent = countries.length;
 
+    updateRegionFilterOptions();
+
     renderCountryDirectory();
 
     renderOverviewCountries();
@@ -471,11 +473,72 @@ function renderCountryDirectory() {
     resultsCount.textContent =
         `Showing ${filteredCountries.length} of ${countries.length} countries`;
 
+    // Update active-region indicator
+    const activeRegionFilter =
+        document.getElementById("active-region-filter");
+
+    if (selectedRegion === "all") {
+
+        activeRegionFilter.textContent = "Showing all regions";
+
+    } else {
+
+        activeRegionFilter.textContent =
+            `Active region: ${selectedRegion}`;
+
+    }
+
     // Display empty state when necessary
     emptyState.classList.toggle(
         "hidden",
         filteredCountries.length !== 0
     );
+
+}
+
+function updateRegionFilterOptions() {
+
+    const selectedRegion = regionFilter.value;
+
+    const regionOptions = [
+        "North Africa",
+        "Levant",
+        "Gulf",
+        "West Asia",
+        "South/Central Asia"
+    ];
+
+    // Count countries in each region
+    const regionCounts = {};
+
+    countries.forEach(country => {
+        regionCounts[country.region] =
+            (regionCounts[country.region] || 0) + 1;
+    });
+
+    // Update dropdown labels
+    regionFilter.replaceChildren();
+
+    const allOption = document.createElement("option");
+    allOption.value = "all";
+    allOption.textContent = `All regions (${countries.length})`;
+
+    regionFilter.appendChild(allOption);
+
+    regionOptions.forEach(region => {
+
+        const option = document.createElement("option");
+
+        option.value = region;
+        option.textContent =
+            `${region} (${regionCounts[region] || 0})`;
+
+        regionFilter.appendChild(option);
+
+    });
+
+    // Preserve the selected region
+    regionFilter.value = selectedRegion;
 
 }
 

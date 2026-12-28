@@ -1256,3 +1256,10 @@ a {
     }
 
 }
+
+.active-filter {
+    margin: 0.5rem 0 1rem;
+    color: #526477;
+    font-size: 0.85rem;
+    font-weight: 500;
+}

@@ -256,14 +256,14 @@
 
                 <label class="filter-box">
                     <span class="sr-only">Filter by region</span>
-                    <select id="region-filter">
+                    <select id="region-filter" aria-label="Filter countries by region">
                         <option value="all">All regions</option>
                         <option value="North Africa">North Africa</option>
                         <option value="Levant">Levant</option>
                         <option value="Gulf">Gulf</option>
                         <option value="West Asia">West Asia</option>
                         <option value="South/Central Asia">South/Central Asia</option>
-                    </select>
+                </select>
                 </label>
 
                 <label class="filter-box sort-box">
@@ -271,12 +271,16 @@
                     <select id="country-sort" aria-label="Sort countries">
                         <option value="name-asc">Country A-Z</option>
                         <option value="name-desc">Country Z-A</option>
-                        <option value="capital-asc">Capital A-Z</option>
+                        <option value="capital-asc">Capital Z-A</option>
                     </select>
 
                 </label>
 
             </div>
+
+            <p id="active-region-filter" class="active-filter">
+                Showing all regions
+            </p>
 
             <p class="results-label" id="results-count"></p>
 
